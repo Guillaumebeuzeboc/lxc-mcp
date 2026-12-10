@@ -1,0 +1,2 @@
+- Maybe clarify that the default remote is local
+- Add an lxd exec entry to the mcp
